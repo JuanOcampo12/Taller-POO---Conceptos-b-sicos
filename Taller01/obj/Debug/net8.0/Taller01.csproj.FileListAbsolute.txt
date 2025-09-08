@@ -1,0 +1,14 @@
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\bin\Debug\net8.0\Taller01.exe
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\bin\Debug\net8.0\Taller01.deps.json
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\bin\Debug\net8.0\Taller01.runtimeconfig.json
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\bin\Debug\net8.0\Taller01.dll
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\bin\Debug\net8.0\Taller01.pdb
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\obj\Debug\net8.0\Taller01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\obj\Debug\net8.0\Taller01.AssemblyInfoInputs.cache
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\obj\Debug\net8.0\Taller01.AssemblyInfo.cs
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\obj\Debug\net8.0\Taller01.csproj.CoreCompileInputs.cache
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\obj\Debug\net8.0\Taller01.dll
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\obj\Debug\net8.0\refint\Taller01.dll
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\obj\Debug\net8.0\Taller01.pdb
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\obj\Debug\net8.0\Taller01.genruntimeconfig.cache
+C:\Users\Juan Ocampo\source\repos\Taller01\Taller01\obj\Debug\net8.0\ref\Taller01.dll
